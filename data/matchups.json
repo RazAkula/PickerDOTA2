@@ -1,0 +1,1942 @@
+{
+  "1": [
+    {
+      "hero_id": 2,
+      "games_played": 890,
+      "wins": 376
+    },
+    {
+      "hero_id": 5,
+      "games_played": 823,
+      "wins": 457
+    },
+    {
+      "hero_id": 6,
+      "games_played": 428,
+      "wins": 182
+    },
+    {
+      "hero_id": 8,
+      "games_played": 962,
+      "wins": 538
+    },
+    {
+      "hero_id": 9,
+      "games_played": 664,
+      "wins": 344
+    },
+    {
+      "hero_id": 10,
+      "games_played": 832,
+      "wins": 386
+    },
+    {
+      "hero_id": 14,
+      "games_played": 880,
+      "wins": 397
+    },
+    {
+      "hero_id": 17,
+      "games_played": 309,
+      "wins": 139
+    },
+    {
+      "hero_id": 21,
+      "games_played": 458,
+      "wins": 224
+    },
+    {
+      "hero_id": 22,
+      "games_played": 243,
+      "wins": 109
+    },
+    {
+      "hero_id": 26,
+      "games_played": 466,
+      "wins": 258
+    },
+    {
+      "hero_id": 35,
+      "games_played": 663,
+      "wins": 308
+    },
+    {
+      "hero_id": 39,
+      "games_played": 679,
+      "wins": 380
+    },
+    {
+      "hero_id": 44,
+      "games_played": 734,
+      "wins": 312
+    },
+    {
+      "hero_id": 46,
+      "games_played": 798,
+      "wins": 382
+    },
+    {
+      "hero_id": 74,
+      "games_played": 769,
+      "wins": 389
+    },
+    {
+      "hero_id": 84,
+      "games_played": 614,
+      "wins": 314
+    },
+    {
+      "hero_id": 101,
+      "games_played": 735,
+      "wins": 426
+    },
+    {
+      "hero_id": 120,
+      "games_played": 659,
+      "wins": 285
+    }
+  ],
+  "2": [
+    {
+      "hero_id": 1,
+      "games_played": 210,
+      "wins": 117
+    },
+    {
+      "hero_id": 5,
+      "games_played": 345,
+      "wins": 181
+    },
+    {
+      "hero_id": 6,
+      "games_played": 756,
+      "wins": 420
+    },
+    {
+      "hero_id": 8,
+      "games_played": 519,
+      "wins": 228
+    },
+    {
+      "hero_id": 9,
+      "games_played": 300,
+      "wins": 147
+    },
+    {
+      "hero_id": 10,
+      "games_played": 225,
+      "wins": 96
+    },
+    {
+      "hero_id": 14,
+      "games_played": 614,
+      "wins": 350
+    },
+    {
+      "hero_id": 17,
+      "games_played": 363,
+      "wins": 186
+    },
+    {
+      "hero_id": 21,
+      "games_played": 210,
+      "wins": 98
+    },
+    {
+      "hero_id": 22,
+      "games_played": 440,
+      "wins": 220
+    },
+    {
+      "hero_id": 26,
+      "games_played": 958,
+      "wins": 507
+    },
+    {
+      "hero_id": 35,
+      "games_played": 698,
+      "wins": 325
+    },
+    {
+      "hero_id": 39,
+      "games_played": 804,
+      "wins": 439
+    },
+    {
+      "hero_id": 44,
+      "games_played": 693,
+      "wins": 337
+    },
+    {
+      "hero_id": 46,
+      "games_played": 645,
+      "wins": 275
+    },
+    {
+      "hero_id": 74,
+      "games_played": 265,
+      "wins": 127
+    },
+    {
+      "hero_id": 84,
+      "games_played": 667,
+      "wins": 368
+    },
+    {
+      "hero_id": 101,
+      "games_played": 945,
+      "wins": 504
+    },
+    {
+      "hero_id": 120,
+      "games_played": 400,
+      "wins": 176
+    }
+  ],
+  "5": [
+    {
+      "hero_id": 1,
+      "games_played": 875,
+      "wins": 477
+    },
+    {
+      "hero_id": 2,
+      "games_played": 716,
+      "wins": 322
+    },
+    {
+      "hero_id": 6,
+      "games_played": 986,
+      "wins": 486
+    },
+    {
+      "hero_id": 8,
+      "games_played": 403,
+      "wins": 221
+    },
+    {
+      "hero_id": 9,
+      "games_played": 822,
+      "wins": 377
+    },
+    {
+      "hero_id": 10,
+      "games_played": 437,
+      "wins": 230
+    },
+    {
+      "hero_id": 14,
+      "games_played": 640,
+      "wins": 343
+    },
+    {
+      "hero_id": 17,
+      "games_played": 747,
+      "wins": 366
+    },
+    {
+      "hero_id": 21,
+      "games_played": 249,
+      "wins": 138
+    },
+    {
+      "hero_id": 22,
+      "games_played": 407,
+      "wins": 223
+    },
+    {
+      "hero_id": 26,
+      "games_played": 209,
+      "wins": 95
+    },
+    {
+      "hero_id": 35,
+      "games_played": 236,
+      "wins": 136
+    },
+    {
+      "hero_id": 39,
+      "games_played": 720,
+      "wins": 310
+    },
+    {
+      "hero_id": 44,
+      "games_played": 761,
+      "wins": 415
+    },
+    {
+      "hero_id": 46,
+      "games_played": 424,
+      "wins": 245
+    },
+    {
+      "hero_id": 74,
+      "games_played": 637,
+      "wins": 326
+    },
+    {
+      "hero_id": 84,
+      "games_played": 296,
+      "wins": 170
+    },
+    {
+      "hero_id": 101,
+      "games_played": 643,
+      "wins": 291
+    },
+    {
+      "hero_id": 120,
+      "games_played": 833,
+      "wins": 390
+    }
+  ],
+  "6": [
+    {
+      "hero_id": 1,
+      "games_played": 223,
+      "wins": 104
+    },
+    {
+      "hero_id": 2,
+      "games_played": 879,
+      "wins": 467
+    },
+    {
+      "hero_id": 5,
+      "games_played": 563,
+      "wins": 325
+    },
+    {
+      "hero_id": 8,
+      "games_played": 657,
+      "wins": 317
+    },
+    {
+      "hero_id": 9,
+      "games_played": 564,
+      "wins": 246
+    },
+    {
+      "hero_id": 10,
+      "games_played": 905,
+      "wins": 470
+    },
+    {
+      "hero_id": 14,
+      "games_played": 343,
+      "wins": 169
+    },
+    {
+      "hero_id": 17,
+      "games_played": 264,
+      "wins": 129
+    },
+    {
+      "hero_id": 21,
+      "games_played": 826,
+      "wins": 424
+    },
+    {
+      "hero_id": 22,
+      "games_played": 748,
+      "wins": 339
+    },
+    {
+      "hero_id": 26,
+      "games_played": 576,
+      "wins": 285
+    },
+    {
+      "hero_id": 35,
+      "games_played": 229,
+      "wins": 119
+    },
+    {
+      "hero_id": 39,
+      "games_played": 989,
+      "wins": 536
+    },
+    {
+      "hero_id": 44,
+      "games_played": 597,
+      "wins": 328
+    },
+    {
+      "hero_id": 46,
+      "games_played": 200,
+      "wins": 114
+    },
+    {
+      "hero_id": 74,
+      "games_played": 294,
+      "wins": 139
+    },
+    {
+      "hero_id": 84,
+      "games_played": 717,
+      "wins": 331
+    },
+    {
+      "hero_id": 101,
+      "games_played": 786,
+      "wins": 384
+    },
+    {
+      "hero_id": 120,
+      "games_played": 490,
+      "wins": 272
+    }
+  ],
+  "8": [
+    {
+      "hero_id": 1,
+      "games_played": 894,
+      "wins": 512
+    },
+    {
+      "hero_id": 2,
+      "games_played": 293,
+      "wins": 142
+    },
+    {
+      "hero_id": 5,
+      "games_played": 843,
+      "wins": 388
+    },
+    {
+      "hero_id": 6,
+      "games_played": 513,
+      "wins": 262
+    },
+    {
+      "hero_id": 9,
+      "games_played": 653,
+      "wins": 351
+    },
+    {
+      "hero_id": 10,
+      "games_played": 930,
+      "wins": 463
+    },
+    {
+      "hero_id": 14,
+      "games_played": 551,
+      "wins": 264
+    },
+    {
+      "hero_id": 17,
+      "games_played": 631,
+      "wins": 297
+    },
+    {
+      "hero_id": 21,
+      "games_played": 592,
+      "wins": 283
+    },
+    {
+      "hero_id": 22,
+      "games_played": 506,
+      "wins": 240
+    },
+    {
+      "hero_id": 26,
+      "games_played": 828,
+      "wins": 471
+    },
+    {
+      "hero_id": 35,
+      "games_played": 420,
+      "wins": 224
+    },
+    {
+      "hero_id": 39,
+      "games_played": 408,
+      "wins": 186
+    },
+    {
+      "hero_id": 44,
+      "games_played": 554,
+      "wins": 275
+    },
+    {
+      "hero_id": 46,
+      "games_played": 737,
+      "wins": 399
+    },
+    {
+      "hero_id": 74,
+      "games_played": 555,
+      "wins": 317
+    },
+    {
+      "hero_id": 84,
+      "games_played": 683,
+      "wins": 329
+    },
+    {
+      "hero_id": 101,
+      "games_played": 759,
+      "wins": 397
+    },
+    {
+      "hero_id": 120,
+      "games_played": 231,
+      "wins": 131
+    }
+  ],
+  "9": [
+    {
+      "hero_id": 1,
+      "games_played": 690,
+      "wins": 354
+    },
+    {
+      "hero_id": 2,
+      "games_played": 549,
+      "wins": 242
+    },
+    {
+      "hero_id": 5,
+      "games_played": 390,
+      "wins": 212
+    },
+    {
+      "hero_id": 6,
+      "games_played": 281,
+      "wins": 139
+    },
+    {
+      "hero_id": 8,
+      "games_played": 787,
+      "wins": 402
+    },
+    {
+      "hero_id": 10,
+      "games_played": 654,
+      "wins": 373
+    },
+    {
+      "hero_id": 14,
+      "games_played": 504,
+      "wins": 252
+    },
+    {
+      "hero_id": 17,
+      "games_played": 365,
+      "wins": 167
+    },
+    {
+      "hero_id": 21,
+      "games_played": 980,
+      "wins": 484
+    },
+    {
+      "hero_id": 22,
+      "games_played": 639,
+      "wins": 316
+    },
+    {
+      "hero_id": 26,
+      "games_played": 460,
+      "wins": 198
+    },
+    {
+      "hero_id": 35,
+      "games_played": 374,
+      "wins": 189
+    },
+    {
+      "hero_id": 39,
+      "games_played": 957,
+      "wins": 428
+    },
+    {
+      "hero_id": 44,
+      "games_played": 838,
+      "wins": 450
+    },
+    {
+      "hero_id": 46,
+      "games_played": 588,
+      "wins": 253
+    },
+    {
+      "hero_id": 74,
+      "games_played": 424,
+      "wins": 192
+    },
+    {
+      "hero_id": 84,
+      "games_played": 723,
+      "wins": 408
+    },
+    {
+      "hero_id": 101,
+      "games_played": 322,
+      "wins": 153
+    },
+    {
+      "hero_id": 120,
+      "games_played": 700,
+      "wins": 337
+    }
+  ],
+  "10": [
+    {
+      "hero_id": 1,
+      "games_played": 422,
+      "wins": 231
+    },
+    {
+      "hero_id": 2,
+      "games_played": 223,
+      "wins": 95
+    },
+    {
+      "hero_id": 5,
+      "games_played": 734,
+      "wins": 343
+    },
+    {
+      "hero_id": 6,
+      "games_played": 696,
+      "wins": 391
+    },
+    {
+      "hero_id": 8,
+      "games_played": 590,
+      "wins": 334
+    },
+    {
+      "hero_id": 9,
+      "games_played": 954,
+      "wins": 487
+    },
+    {
+      "hero_id": 14,
+      "games_played": 851,
+      "wins": 418
+    },
+    {
+      "hero_id": 17,
+      "games_played": 330,
+      "wins": 170
+    },
+    {
+      "hero_id": 21,
+      "games_played": 558,
+      "wins": 292
+    },
+    {
+      "hero_id": 22,
+      "games_played": 574,
+      "wins": 326
+    },
+    {
+      "hero_id": 26,
+      "games_played": 576,
+      "wins": 301
+    },
+    {
+      "hero_id": 35,
+      "games_played": 680,
+      "wins": 347
+    },
+    {
+      "hero_id": 39,
+      "games_played": 984,
+      "wins": 528
+    },
+    {
+      "hero_id": 44,
+      "games_played": 510,
+      "wins": 268
+    },
+    {
+      "hero_id": 46,
+      "games_played": 951,
+      "wins": 551
+    },
+    {
+      "hero_id": 74,
+      "games_played": 998,
+      "wins": 437
+    },
+    {
+      "hero_id": 84,
+      "games_played": 351,
+      "wins": 190
+    },
+    {
+      "hero_id": 101,
+      "games_played": 551,
+      "wins": 260
+    },
+    {
+      "hero_id": 120,
+      "games_played": 612,
+      "wins": 288
+    }
+  ],
+  "14": [
+    {
+      "hero_id": 1,
+      "games_played": 356,
+      "wins": 198
+    },
+    {
+      "hero_id": 2,
+      "games_played": 952,
+      "wins": 479
+    },
+    {
+      "hero_id": 5,
+      "games_played": 777,
+      "wins": 395
+    },
+    {
+      "hero_id": 6,
+      "games_played": 558,
+      "wins": 250
+    },
+    {
+      "hero_id": 8,
+      "games_played": 491,
+      "wins": 241
+    },
+    {
+      "hero_id": 9,
+      "games_played": 600,
+      "wins": 289
+    },
+    {
+      "hero_id": 10,
+      "games_played": 554,
+      "wins": 305
+    },
+    {
+      "hero_id": 17,
+      "games_played": 968,
+      "wins": 449
+    },
+    {
+      "hero_id": 21,
+      "games_played": 579,
+      "wins": 253
+    },
+    {
+      "hero_id": 22,
+      "games_played": 513,
+      "wins": 266
+    },
+    {
+      "hero_id": 26,
+      "games_played": 814,
+      "wins": 438
+    },
+    {
+      "hero_id": 35,
+      "games_played": 855,
+      "wins": 404
+    },
+    {
+      "hero_id": 39,
+      "games_played": 575,
+      "wins": 263
+    },
+    {
+      "hero_id": 44,
+      "games_played": 353,
+      "wins": 182
+    },
+    {
+      "hero_id": 46,
+      "games_played": 788,
+      "wins": 351
+    },
+    {
+      "hero_id": 74,
+      "games_played": 512,
+      "wins": 289
+    },
+    {
+      "hero_id": 84,
+      "games_played": 339,
+      "wins": 157
+    },
+    {
+      "hero_id": 101,
+      "games_played": 478,
+      "wins": 227
+    },
+    {
+      "hero_id": 120,
+      "games_played": 382,
+      "wins": 163
+    }
+  ],
+  "17": [
+    {
+      "hero_id": 1,
+      "games_played": 354,
+      "wins": 156
+    },
+    {
+      "hero_id": 2,
+      "games_played": 661,
+      "wins": 299
+    },
+    {
+      "hero_id": 5,
+      "games_played": 551,
+      "wins": 292
+    },
+    {
+      "hero_id": 6,
+      "games_played": 549,
+      "wins": 238
+    },
+    {
+      "hero_id": 8,
+      "games_played": 454,
+      "wins": 230
+    },
+    {
+      "hero_id": 9,
+      "games_played": 385,
+      "wins": 174
+    },
+    {
+      "hero_id": 10,
+      "games_played": 668,
+      "wins": 298
+    },
+    {
+      "hero_id": 14,
+      "games_played": 418,
+      "wins": 240
+    },
+    {
+      "hero_id": 21,
+      "games_played": 882,
+      "wins": 462
+    },
+    {
+      "hero_id": 22,
+      "games_played": 966,
+      "wins": 492
+    },
+    {
+      "hero_id": 26,
+      "games_played": 920,
+      "wins": 457
+    },
+    {
+      "hero_id": 35,
+      "games_played": 558,
+      "wins": 321
+    },
+    {
+      "hero_id": 39,
+      "games_played": 819,
+      "wins": 441
+    },
+    {
+      "hero_id": 44,
+      "games_played": 849,
+      "wins": 408
+    },
+    {
+      "hero_id": 46,
+      "games_played": 395,
+      "wins": 183
+    },
+    {
+      "hero_id": 74,
+      "games_played": 655,
+      "wins": 376
+    },
+    {
+      "hero_id": 84,
+      "games_played": 320,
+      "wins": 173
+    },
+    {
+      "hero_id": 101,
+      "games_played": 658,
+      "wins": 350
+    },
+    {
+      "hero_id": 120,
+      "games_played": 767,
+      "wins": 439
+    }
+  ],
+  "21": [
+    {
+      "hero_id": 1,
+      "games_played": 550,
+      "wins": 259
+    },
+    {
+      "hero_id": 2,
+      "games_played": 423,
+      "wins": 179
+    },
+    {
+      "hero_id": 5,
+      "games_played": 875,
+      "wins": 376
+    },
+    {
+      "hero_id": 6,
+      "games_played": 668,
+      "wins": 364
+    },
+    {
+      "hero_id": 8,
+      "games_played": 489,
+      "wins": 244
+    },
+    {
+      "hero_id": 9,
+      "games_played": 569,
+      "wins": 328
+    },
+    {
+      "hero_id": 10,
+      "games_played": 715,
+      "wins": 352
+    },
+    {
+      "hero_id": 14,
+      "games_played": 288,
+      "wins": 143
+    },
+    {
+      "hero_id": 17,
+      "games_played": 717,
+      "wins": 399
+    },
+    {
+      "hero_id": 22,
+      "games_played": 349,
+      "wins": 152
+    },
+    {
+      "hero_id": 26,
+      "games_played": 821,
+      "wins": 377
+    },
+    {
+      "hero_id": 35,
+      "games_played": 438,
+      "wins": 186
+    },
+    {
+      "hero_id": 39,
+      "games_played": 985,
+      "wins": 523
+    },
+    {
+      "hero_id": 44,
+      "games_played": 810,
+      "wins": 419
+    },
+    {
+      "hero_id": 46,
+      "games_played": 329,
+      "wins": 187
+    },
+    {
+      "hero_id": 74,
+      "games_played": 513,
+      "wins": 245
+    },
+    {
+      "hero_id": 84,
+      "games_played": 706,
+      "wins": 337
+    },
+    {
+      "hero_id": 101,
+      "games_played": 891,
+      "wins": 436
+    },
+    {
+      "hero_id": 120,
+      "games_played": 519,
+      "wins": 298
+    }
+  ],
+  "22": [
+    {
+      "hero_id": 1,
+      "games_played": 339,
+      "wins": 145
+    },
+    {
+      "hero_id": 2,
+      "games_played": 596,
+      "wins": 279
+    },
+    {
+      "hero_id": 5,
+      "games_played": 838,
+      "wins": 387
+    },
+    {
+      "hero_id": 6,
+      "games_played": 363,
+      "wins": 192
+    },
+    {
+      "hero_id": 8,
+      "games_played": 470,
+      "wins": 226
+    },
+    {
+      "hero_id": 9,
+      "games_played": 568,
+      "wins": 288
+    },
+    {
+      "hero_id": 10,
+      "games_played": 936,
+      "wins": 463
+    },
+    {
+      "hero_id": 14,
+      "games_played": 693,
+      "wins": 334
+    },
+    {
+      "hero_id": 17,
+      "games_played": 647,
+      "wins": 371
+    },
+    {
+      "hero_id": 21,
+      "games_played": 277,
+      "wins": 125
+    },
+    {
+      "hero_id": 26,
+      "games_played": 497,
+      "wins": 259
+    },
+    {
+      "hero_id": 35,
+      "games_played": 851,
+      "wins": 484
+    },
+    {
+      "hero_id": 39,
+      "games_played": 365,
+      "wins": 193
+    },
+    {
+      "hero_id": 44,
+      "games_played": 940,
+      "wins": 491
+    },
+    {
+      "hero_id": 46,
+      "games_played": 314,
+      "wins": 153
+    },
+    {
+      "hero_id": 74,
+      "games_played": 481,
+      "wins": 273
+    },
+    {
+      "hero_id": 84,
+      "games_played": 516,
+      "wins": 273
+    },
+    {
+      "hero_id": 101,
+      "games_played": 770,
+      "wins": 421
+    },
+    {
+      "hero_id": 120,
+      "games_played": 462,
+      "wins": 246
+    }
+  ],
+  "26": [
+    {
+      "hero_id": 1,
+      "games_played": 869,
+      "wins": 411
+    },
+    {
+      "hero_id": 2,
+      "games_played": 747,
+      "wins": 427
+    },
+    {
+      "hero_id": 5,
+      "games_played": 382,
+      "wins": 161
+    },
+    {
+      "hero_id": 6,
+      "games_played": 570,
+      "wins": 282
+    },
+    {
+      "hero_id": 8,
+      "games_played": 945,
+      "wins": 516
+    },
+    {
+      "hero_id": 9,
+      "games_played": 256,
+      "wins": 121
+    },
+    {
+      "hero_id": 10,
+      "games_played": 709,
+      "wins": 351
+    },
+    {
+      "hero_id": 14,
+      "games_played": 793,
+      "wins": 431
+    },
+    {
+      "hero_id": 17,
+      "games_played": 586,
+      "wins": 331
+    },
+    {
+      "hero_id": 21,
+      "games_played": 398,
+      "wins": 217
+    },
+    {
+      "hero_id": 22,
+      "games_played": 709,
+      "wins": 340
+    },
+    {
+      "hero_id": 35,
+      "games_played": 435,
+      "wins": 242
+    },
+    {
+      "hero_id": 39,
+      "games_played": 284,
+      "wins": 158
+    },
+    {
+      "hero_id": 44,
+      "games_played": 723,
+      "wins": 410
+    },
+    {
+      "hero_id": 46,
+      "games_played": 323,
+      "wins": 184
+    },
+    {
+      "hero_id": 74,
+      "games_played": 266,
+      "wins": 149
+    },
+    {
+      "hero_id": 84,
+      "games_played": 540,
+      "wins": 264
+    },
+    {
+      "hero_id": 101,
+      "games_played": 537,
+      "wins": 276
+    },
+    {
+      "hero_id": 120,
+      "games_played": 831,
+      "wins": 450
+    }
+  ],
+  "35": [
+    {
+      "hero_id": 1,
+      "games_played": 422,
+      "wins": 216
+    },
+    {
+      "hero_id": 2,
+      "games_played": 424,
+      "wins": 220
+    },
+    {
+      "hero_id": 5,
+      "games_played": 989,
+      "wins": 423
+    },
+    {
+      "hero_id": 6,
+      "games_played": 700,
+      "wins": 298
+    },
+    {
+      "hero_id": 8,
+      "games_played": 771,
+      "wins": 358
+    },
+    {
+      "hero_id": 9,
+      "games_played": 622,
+      "wins": 283
+    },
+    {
+      "hero_id": 10,
+      "games_played": 654,
+      "wins": 338
+    },
+    {
+      "hero_id": 14,
+      "games_played": 463,
+      "wins": 255
+    },
+    {
+      "hero_id": 17,
+      "games_played": 974,
+      "wins": 479
+    },
+    {
+      "hero_id": 21,
+      "games_played": 227,
+      "wins": 106
+    },
+    {
+      "hero_id": 22,
+      "games_played": 940,
+      "wins": 517
+    },
+    {
+      "hero_id": 26,
+      "games_played": 885,
+      "wins": 413
+    },
+    {
+      "hero_id": 39,
+      "games_played": 363,
+      "wins": 174
+    },
+    {
+      "hero_id": 44,
+      "games_played": 925,
+      "wins": 408
+    },
+    {
+      "hero_id": 46,
+      "games_played": 987,
+      "wins": 486
+    },
+    {
+      "hero_id": 74,
+      "games_played": 363,
+      "wins": 204
+    },
+    {
+      "hero_id": 84,
+      "games_played": 511,
+      "wins": 250
+    },
+    {
+      "hero_id": 101,
+      "games_played": 607,
+      "wins": 289
+    },
+    {
+      "hero_id": 120,
+      "games_played": 348,
+      "wins": 152
+    }
+  ],
+  "39": [
+    {
+      "hero_id": 1,
+      "games_played": 895,
+      "wins": 462
+    },
+    {
+      "hero_id": 2,
+      "games_played": 828,
+      "wins": 448
+    },
+    {
+      "hero_id": 5,
+      "games_played": 251,
+      "wins": 132
+    },
+    {
+      "hero_id": 6,
+      "games_played": 810,
+      "wins": 468
+    },
+    {
+      "hero_id": 8,
+      "games_played": 375,
+      "wins": 173
+    },
+    {
+      "hero_id": 9,
+      "games_played": 335,
+      "wins": 191
+    },
+    {
+      "hero_id": 10,
+      "games_played": 780,
+      "wins": 450
+    },
+    {
+      "hero_id": 14,
+      "games_played": 388,
+      "wins": 192
+    },
+    {
+      "hero_id": 17,
+      "games_played": 791,
+      "wins": 430
+    },
+    {
+      "hero_id": 21,
+      "games_played": 757,
+      "wins": 437
+    },
+    {
+      "hero_id": 22,
+      "games_played": 739,
+      "wins": 335
+    },
+    {
+      "hero_id": 26,
+      "games_played": 876,
+      "wins": 383
+    },
+    {
+      "hero_id": 35,
+      "games_played": 501,
+      "wins": 227
+    },
+    {
+      "hero_id": 44,
+      "games_played": 289,
+      "wins": 138
+    },
+    {
+      "hero_id": 46,
+      "games_played": 810,
+      "wins": 460
+    },
+    {
+      "hero_id": 74,
+      "games_played": 488,
+      "wins": 271
+    },
+    {
+      "hero_id": 84,
+      "games_played": 968,
+      "wins": 558
+    },
+    {
+      "hero_id": 101,
+      "games_played": 509,
+      "wins": 272
+    },
+    {
+      "hero_id": 120,
+      "games_played": 431,
+      "wins": 203
+    }
+  ],
+  "44": [
+    {
+      "hero_id": 1,
+      "games_played": 227,
+      "wins": 120
+    },
+    {
+      "hero_id": 2,
+      "games_played": 533,
+      "wins": 276
+    },
+    {
+      "hero_id": 5,
+      "games_played": 824,
+      "wins": 439
+    },
+    {
+      "hero_id": 6,
+      "games_played": 843,
+      "wins": 421
+    },
+    {
+      "hero_id": 8,
+      "games_played": 582,
+      "wins": 286
+    },
+    {
+      "hero_id": 9,
+      "games_played": 787,
+      "wins": 431
+    },
+    {
+      "hero_id": 10,
+      "games_played": 730,
+      "wins": 352
+    },
+    {
+      "hero_id": 14,
+      "games_played": 674,
+      "wins": 304
+    },
+    {
+      "hero_id": 17,
+      "games_played": 501,
+      "wins": 276
+    },
+    {
+      "hero_id": 21,
+      "games_played": 685,
+      "wins": 371
+    },
+    {
+      "hero_id": 22,
+      "games_played": 709,
+      "wins": 403
+    },
+    {
+      "hero_id": 26,
+      "games_played": 932,
+      "wins": 489
+    },
+    {
+      "hero_id": 35,
+      "games_played": 305,
+      "wins": 172
+    },
+    {
+      "hero_id": 39,
+      "games_played": 496,
+      "wins": 217
+    },
+    {
+      "hero_id": 46,
+      "games_played": 808,
+      "wins": 406
+    },
+    {
+      "hero_id": 74,
+      "games_played": 934,
+      "wins": 512
+    },
+    {
+      "hero_id": 84,
+      "games_played": 224,
+      "wins": 124
+    },
+    {
+      "hero_id": 101,
+      "games_played": 731,
+      "wins": 366
+    },
+    {
+      "hero_id": 120,
+      "games_played": 225,
+      "wins": 97
+    }
+  ],
+  "46": [
+    {
+      "hero_id": 1,
+      "games_played": 496,
+      "wins": 268
+    },
+    {
+      "hero_id": 2,
+      "games_played": 228,
+      "wins": 116
+    },
+    {
+      "hero_id": 5,
+      "games_played": 989,
+      "wins": 460
+    },
+    {
+      "hero_id": 6,
+      "games_played": 949,
+      "wins": 399
+    },
+    {
+      "hero_id": 8,
+      "games_played": 808,
+      "wins": 426
+    },
+    {
+      "hero_id": 9,
+      "games_played": 255,
+      "wins": 127
+    },
+    {
+      "hero_id": 10,
+      "games_played": 994,
+      "wins": 567
+    },
+    {
+      "hero_id": 14,
+      "games_played": 324,
+      "wins": 174
+    },
+    {
+      "hero_id": 17,
+      "games_played": 418,
+      "wins": 192
+    },
+    {
+      "hero_id": 21,
+      "games_played": 939,
+      "wins": 419
+    },
+    {
+      "hero_id": 22,
+      "games_played": 530,
+      "wins": 235
+    },
+    {
+      "hero_id": 26,
+      "games_played": 947,
+      "wins": 421
+    },
+    {
+      "hero_id": 35,
+      "games_played": 561,
+      "wins": 324
+    },
+    {
+      "hero_id": 39,
+      "games_played": 936,
+      "wins": 507
+    },
+    {
+      "hero_id": 44,
+      "games_played": 610,
+      "wins": 330
+    },
+    {
+      "hero_id": 74,
+      "games_played": 753,
+      "wins": 400
+    },
+    {
+      "hero_id": 84,
+      "games_played": 744,
+      "wins": 323
+    },
+    {
+      "hero_id": 101,
+      "games_played": 742,
+      "wins": 419
+    },
+    {
+      "hero_id": 120,
+      "games_played": 378,
+      "wins": 179
+    }
+  ],
+  "74": [
+    {
+      "hero_id": 1,
+      "games_played": 629,
+      "wins": 336
+    },
+    {
+      "hero_id": 2,
+      "games_played": 488,
+      "wins": 211
+    },
+    {
+      "hero_id": 5,
+      "games_played": 657,
+      "wins": 333
+    },
+    {
+      "hero_id": 6,
+      "games_played": 470,
+      "wins": 206
+    },
+    {
+      "hero_id": 8,
+      "games_played": 954,
+      "wins": 469
+    },
+    {
+      "hero_id": 9,
+      "games_played": 360,
+      "wins": 167
+    },
+    {
+      "hero_id": 10,
+      "games_played": 288,
+      "wins": 167
+    },
+    {
+      "hero_id": 14,
+      "games_played": 924,
+      "wins": 446
+    },
+    {
+      "hero_id": 17,
+      "games_played": 971,
+      "wins": 496
+    },
+    {
+      "hero_id": 21,
+      "games_played": 486,
+      "wins": 235
+    },
+    {
+      "hero_id": 22,
+      "games_played": 938,
+      "wins": 447
+    },
+    {
+      "hero_id": 26,
+      "games_played": 892,
+      "wins": 387
+    },
+    {
+      "hero_id": 35,
+      "games_played": 913,
+      "wins": 413
+    },
+    {
+      "hero_id": 39,
+      "games_played": 876,
+      "wins": 418
+    },
+    {
+      "hero_id": 44,
+      "games_played": 842,
+      "wins": 477
+    },
+    {
+      "hero_id": 46,
+      "games_played": 757,
+      "wins": 402
+    },
+    {
+      "hero_id": 84,
+      "games_played": 561,
+      "wins": 303
+    },
+    {
+      "hero_id": 101,
+      "games_played": 847,
+      "wins": 394
+    },
+    {
+      "hero_id": 120,
+      "games_played": 570,
+      "wins": 325
+    }
+  ],
+  "84": [
+    {
+      "hero_id": 1,
+      "games_played": 658,
+      "wins": 331
+    },
+    {
+      "hero_id": 2,
+      "games_played": 860,
+      "wins": 442
+    },
+    {
+      "hero_id": 5,
+      "games_played": 964,
+      "wins": 423
+    },
+    {
+      "hero_id": 6,
+      "games_played": 410,
+      "wins": 215
+    },
+    {
+      "hero_id": 8,
+      "games_played": 506,
+      "wins": 261
+    },
+    {
+      "hero_id": 9,
+      "games_played": 923,
+      "wins": 484
+    },
+    {
+      "hero_id": 10,
+      "games_played": 801,
+      "wins": 361
+    },
+    {
+      "hero_id": 14,
+      "games_played": 421,
+      "wins": 189
+    },
+    {
+      "hero_id": 17,
+      "games_played": 805,
+      "wins": 357
+    },
+    {
+      "hero_id": 21,
+      "games_played": 484,
+      "wins": 252
+    },
+    {
+      "hero_id": 22,
+      "games_played": 745,
+      "wins": 360
+    },
+    {
+      "hero_id": 26,
+      "games_played": 546,
+      "wins": 267
+    },
+    {
+      "hero_id": 35,
+      "games_played": 542,
+      "wins": 261
+    },
+    {
+      "hero_id": 39,
+      "games_played": 983,
+      "wins": 564
+    },
+    {
+      "hero_id": 44,
+      "games_played": 864,
+      "wins": 367
+    },
+    {
+      "hero_id": 46,
+      "games_played": 274,
+      "wins": 145
+    },
+    {
+      "hero_id": 74,
+      "games_played": 796,
+      "wins": 392
+    },
+    {
+      "hero_id": 101,
+      "games_played": 610,
+      "wins": 304
+    },
+    {
+      "hero_id": 120,
+      "games_played": 370,
+      "wins": 165
+    }
+  ],
+  "101": [
+    {
+      "hero_id": 1,
+      "games_played": 998,
+      "wins": 526
+    },
+    {
+      "hero_id": 2,
+      "games_played": 768,
+      "wins": 437
+    },
+    {
+      "hero_id": 5,
+      "games_played": 361,
+      "wins": 184
+    },
+    {
+      "hero_id": 6,
+      "games_played": 544,
+      "wins": 292
+    },
+    {
+      "hero_id": 8,
+      "games_played": 718,
+      "wins": 382
+    },
+    {
+      "hero_id": 9,
+      "games_played": 483,
+      "wins": 215
+    },
+    {
+      "hero_id": 10,
+      "games_played": 462,
+      "wins": 227
+    },
+    {
+      "hero_id": 14,
+      "games_played": 472,
+      "wins": 225
+    },
+    {
+      "hero_id": 17,
+      "games_played": 758,
+      "wins": 388
+    },
+    {
+      "hero_id": 21,
+      "games_played": 546,
+      "wins": 305
+    },
+    {
+      "hero_id": 22,
+      "games_played": 831,
+      "wins": 444
+    },
+    {
+      "hero_id": 26,
+      "games_played": 670,
+      "wins": 327
+    },
+    {
+      "hero_id": 35,
+      "games_played": 483,
+      "wins": 242
+    },
+    {
+      "hero_id": 39,
+      "games_played": 770,
+      "wins": 371
+    },
+    {
+      "hero_id": 44,
+      "games_played": 604,
+      "wins": 318
+    },
+    {
+      "hero_id": 46,
+      "games_played": 921,
+      "wins": 487
+    },
+    {
+      "hero_id": 74,
+      "games_played": 423,
+      "wins": 232
+    },
+    {
+      "hero_id": 84,
+      "games_played": 594,
+      "wins": 298
+    },
+    {
+      "hero_id": 120,
+      "games_played": 305,
+      "wins": 146
+    }
+  ],
+  "120": [
+    {
+      "hero_id": 1,
+      "games_played": 259,
+      "wins": 133
+    },
+    {
+      "hero_id": 2,
+      "games_played": 302,
+      "wins": 139
+    },
+    {
+      "hero_id": 5,
+      "games_played": 443,
+      "wins": 242
+    },
+    {
+      "hero_id": 6,
+      "games_played": 876,
+      "wins": 419
+    },
+    {
+      "hero_id": 8,
+      "games_played": 945,
+      "wins": 403
+    },
+    {
+      "hero_id": 9,
+      "games_played": 506,
+      "wins": 263
+    },
+    {
+      "hero_id": 10,
+      "games_played": 456,
+      "wins": 229
+    },
+    {
+      "hero_id": 14,
+      "games_played": 232,
+      "wins": 106
+    },
+    {
+      "hero_id": 17,
+      "games_played": 963,
+      "wins": 514
+    },
+    {
+      "hero_id": 21,
+      "games_played": 969,
+      "wins": 469
+    },
+    {
+      "hero_id": 22,
+      "games_played": 766,
+      "wins": 362
+    },
+    {
+      "hero_id": 26,
+      "games_played": 806,
+      "wins": 440
+    },
+    {
+      "hero_id": 35,
+      "games_played": 278,
+      "wins": 125
+    },
+    {
+      "hero_id": 39,
+      "games_played": 458,
+      "wins": 214
+    },
+    {
+      "hero_id": 44,
+      "games_played": 248,
+      "wins": 105
+    },
+    {
+      "hero_id": 46,
+      "games_played": 465,
+      "wins": 212
+    },
+    {
+      "hero_id": 74,
+      "games_played": 952,
+      "wins": 470
+    },
+    {
+      "hero_id": 84,
+      "games_played": 328,
+      "wins": 149
+    },
+    {
+      "hero_id": 101,
+      "games_played": 497,
+      "wins": 219
+    }
+  ]
+}

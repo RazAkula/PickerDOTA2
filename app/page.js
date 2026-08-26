@@ -29,12 +29,20 @@ function HeroSlots({ title, ids, onRemove }) {
   );
 }
 
+const DEFAULT_VISIBLE_COUNT = 24;
+
+const sortedByPopularity = [...heroes].sort(
+  (a, b) => (a.popularity ?? 999) - (b.popularity ?? 999)
+);
+
 function HeroPicker({ label, selectedIds, disabledIds, onToggle }) {
   const [query, setQuery] = useState("");
 
-  const filtered = heroes.filter((h) =>
-    h.localized_name.toLowerCase().includes(query.toLowerCase())
-  );
+  const filtered = query
+    ? heroes.filter((h) =>
+        h.localized_name.toLowerCase().includes(query.toLowerCase())
+      )
+    : sortedByPopularity.slice(0, DEFAULT_VISIBLE_COUNT);
 
   return (
     <div className="panel">
@@ -45,6 +53,11 @@ function HeroPicker({ label, selectedIds, disabledIds, onToggle }) {
         value={query}
         onChange={(e) => setQuery(e.target.value)}
       />
+      {!query && (
+        <p style={{ fontSize: 12, color: "var(--text-secondary)", margin: "-4px 0 8px" }}>
+          Показаны {DEFAULT_VISIBLE_COUNT} популярных героев — остальные найдутся через поиск
+        </p>
+      )}
       <div className="hero-grid">
         {filtered.map((h) => {
           const isSelected = selectedIds.includes(h.id);

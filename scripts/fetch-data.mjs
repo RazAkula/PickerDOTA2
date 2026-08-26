@@ -9,11 +9,14 @@
 // Рекомендуется гонять раз в сутки по крону (Vercel Cron / GitHub Actions),
 // чтобы данные не устаревали.
 
-import { writeFile } from "node:fs/promises";
+import { writeFile, readFile } from "node:fs/promises";
 import path from "node:path";
 
 const OPENDOTA_BASE = "https://api.opendota.com/api";
 const OUT_DIR = path.join(process.cwd(), "data");
+const MAX_RETRIES = 4;
+const RETRY_DELAY_MS = 2000;
+const REQUEST_DELAY_MS = 400; // пауза между запросами, чтобы не словить 524/500
 
 async function fetchJson(url) {
   const res = await fetch(url);
@@ -23,21 +26,64 @@ async function fetchJson(url) {
   return res.json();
 }
 
+async function fetchWithRetry(url, retries = MAX_RETRIES) {
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    try {
+      return await fetchJson(url);
+    } catch (err) {
+      if (attempt === retries) throw err;
+      const delay = RETRY_DELAY_MS * attempt; // растущая пауза между попытками
+      console.warn(
+        `  попытка ${attempt} не удалась (${err.message}), жду ${delay}мс...`
+      );
+      await new Promise((r) => setTimeout(r, delay));
+    }
+  }
+}
+
+async function loadExistingMatchups() {
+  try {
+    const raw = await readFile(path.join(OUT_DIR, "matchups.json"), "utf-8");
+    return JSON.parse(raw);
+  } catch {
+    return {};
+  }
+}
+
 async function main() {
   console.log("Загружаю список героев...");
   const heroesRaw = await fetchJson(`${OPENDOTA_BASE}/heroes`);
 
-  const heroes = heroesRaw.map((h) => ({
-    id: h.id,
-    name: h.name, // например npc_dota_hero_axe
-    localized_name: h.localized_name,
-    primary_attr: h.primary_attr,
-    roles: h.roles,
-    img: `https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/${h.name.replace(
-      "npc_dota_hero_",
-      ""
-    )}.png`,
-  }));
+  console.log("Загружаю статистику пиков (для сортировки по популярности)...");
+  const statsRaw = await fetchJson(`${OPENDOTA_BASE}/heroStats`);
+  const pickCountByHero = new Map();
+  for (const s of statsRaw) {
+    // Суммируем пики по всем бракетам ммр (X_pick поля) — грубая оценка
+    // общей популярности героя в паблик-матчах.
+    const totalPicks = Object.keys(s)
+      .filter((k) => /^\d+_pick$/.test(k))
+      .reduce((sum, k) => sum + (s[k] || 0), 0);
+    pickCountByHero.set(s.id, totalPicks);
+  }
+
+  const heroes = heroesRaw
+    .map((h) => ({
+      id: h.id,
+      name: h.name, // например npc_dota_hero_axe
+      localized_name: h.localized_name,
+      primary_attr: h.primary_attr,
+      roles: h.roles,
+      img: `https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/${h.name.replace(
+        "npc_dota_hero_",
+        ""
+      )}.png`,
+      picks: pickCountByHero.get(h.id) || 0,
+    }))
+    // Сортируем по убыванию популярности и проставляем ранг —
+    // фронт использует это поле, чтобы по умолчанию показывать
+    // только топ-N героев, а остальных отдавать по поиску.
+    .sort((a, b) => b.picks - a.picks)
+    .map((h, i) => ({ ...h, popularity: i }));
 
   await writeFile(
     path.join(OUT_DIR, "heroes.json"),
@@ -45,13 +91,21 @@ async function main() {
   );
   console.log(`Сохранено ${heroes.length} героев -> data/heroes.json`);
 
-  console.log("Загружаю матчапы по каждому герою (это займёт минуту)...");
-  const matchups = {};
+  console.log("Загружаю матчапы по каждому герою (это займёт пару минут)...");
 
-  // OpenDota просит не долбить API слишком часто — делаем с небольшой паузой
+  // Подхватываем то, что уже успешно скачано в прошлый раз — если у скрипта
+  // что-то не получилось из-за таймаутов OpenDota, повторный запуск дозальёт
+  // только недостающих героев, а не будет качать всё с нуля.
+  const matchups = await loadExistingMatchups();
+  const failed = [];
+
   for (const hero of heroes) {
+    if (matchups[hero.id] && matchups[hero.id].length > 0) {
+      process.stdout.write(".");
+      continue; // уже есть данные с прошлого запуска — пропускаем
+    }
     try {
-      const data = await fetchJson(
+      const data = await fetchWithRetry(
         `${OPENDOTA_BASE}/heroes/${hero.id}/matchups`
       );
       matchups[hero.id] = data.map((m) => ({
@@ -61,9 +115,10 @@ async function main() {
       }));
       process.stdout.write(".");
     } catch (err) {
-      console.warn(`\nНе удалось получить матчапы для ${hero.localized_name}:`, err.message);
+      failed.push(hero.localized_name);
+      console.warn(`\nНе удалось получить матчапы для ${hero.localized_name}: ${err.message}`);
     }
-    await new Promise((r) => setTimeout(r, 150));
+    await new Promise((r) => setTimeout(r, REQUEST_DELAY_MS));
   }
 
   await writeFile(
@@ -71,9 +126,19 @@ async function main() {
     JSON.stringify(matchups, null, 2)
   );
   console.log(`\nСохранены матчапы -> data/matchups.json`);
+
+  if (failed.length > 0) {
+    console.log(
+      `\n${failed.length} героев не удалось загрузить (${failed.join(", ")}).`
+    );
+    console.log("Просто запусти скрипт ещё раз — он дозальёт только их.");
+  } else {
+    console.log("Все герои загружены успешно.");
+  }
 }
 
 main().catch((err) => {
   console.error(err);
   process.exit(1);
 });
+
